@@ -7,7 +7,7 @@ Smart Predictive & Integrated Defect Evaluation Robot
 
 ---
 
-### 📌 프로젝트 개요
+#### 📌 프로젝트 개요
 S.P.I.D.E.R는 스마트팩토리 환경을 가정하여  
 설비 센서 데이터와 비전 데이터를 함께 활용하는  
 **예지 보전 및 품질 검사 통합 시스템**입니다.
@@ -17,7 +17,7 @@ S.P.I.D.E.R는 스마트팩토리 환경을 가정하여
 
 ---
 
-### 🛠 사용 기술
+#### 🛠 사용 기술
 - **Frontend**: React, Socket.io
 - **Backend**: Flask, Spring Boot
 - **AI**: LSTM (시계열 예측), YOLO (객체 탐지)
@@ -26,7 +26,7 @@ S.P.I.D.E.R는 스마트팩토리 환경을 가정하여
 
 ---
 
-### 👤 담당 역할
+#### 👤 담당 역할
 
 #### 1️⃣ 센서 데이터 기반 예지 보전 기능
 - 온도, 습도, 소음 등 설비 센서 데이터 수집 및 처리
@@ -42,7 +42,7 @@ S.P.I.D.E.R는 스마트팩토리 환경을 가정하여
 
 ---
 
-### 🧠 작업 과정에서의 고민
+#### 🧠 작업 과정에서의 고민
 센서 데이터는 단순한 값 비교만으로는  
 설비 상태 변화를 직관적으로 파악하기 어렵다고 느꼈습니다.
 
@@ -51,7 +51,7 @@ S.P.I.D.E.R는 스마트팩토리 환경을 가정하여
 
 ---
 
-### 🔍 아쉬웠던 점 및 개선 방향
+#### 🔍 아쉬웠던 점 및 개선 방향
 - 실제 산업 환경 데이터가 아닌 시뮬레이션 기반 데이터라는 한계가 있었습니다.
 - **개선** : 향후 실제 설비 데이터가 확보된다면 위험도 산정 로직 고도화 및 모델 성능 개선을 진행해보고 싶습니다.
 - 프로젝트 진행 당시에는 전체 시스템 흐름과 기능 구현에 집중하다 보니 실시간 데이터 증가에 따른 서버 부하나 확장성까지는 충분히 고려하지 못했습니다.
@@ -59,7 +59,7 @@ S.P.I.D.E.R는 스마트팩토리 환경을 가정하여
 
 ---
 
-### 🔗 레포지토리 링크
+#### 🔗 레포지토리 링크
 - **Frontend**: [🔗 front Github](https://github.com/betterproject-dev/spider_front)
 - **Backend (Flask)**: [🔗 Flask Github](https://github.com/betterproject-dev/spider_flask)  -  Python 기반 데이터 전처리 및 AI 모델 추론 엔진 <br/>
 - **Backend (Spring)**: [🔗 Spring Github](https://github.com/betterproject-dev/spider_spring) - Java 기반 설비·이력 관리 및 비즈니스 로직 API
