@@ -59,6 +59,15 @@ S.P.I.D.E.R는 스마트팩토리 환경을 가정하여
 
 ---
 
+#### 🔧 Post-Project Improvement
+
+프로젝트 종료 이후 모델과 위험 기준을 개인적으로 보완한 버전은
+아래 개인 레포에서 확인할 수 있습니다.
+
+👉 [S.P.I.D.E.R Flask AI 개선 버전 링크](https://github.com/guswlsl1216/spider_flask)
+
+---
+
 #### 🔗 레포지토리 링크
 - **Frontend**: [🔗 front Github](https://github.com/betterproject-dev/spider_front)
 - **Backend (Flask)**: [🔗 Flask Github](https://github.com/betterproject-dev/spider_flask)  -  Python 기반 데이터 전처리 및 AI 모델 추론 엔진 <br/>
